@@ -1,0 +1,18 @@
+project_id   = "your-gcp-project-id"
+region       = "us-east1"
+zones        = ["us-east1-b", "us-east1-c"]
+project_name = "private-mig"
+
+subnet_cidr_1 = "10.100.10.0/24"
+subnet_cidr_2 = "10.100.20.0/24"
+
+machine_type = "e2-micro"
+desired_size = 1
+
+db_name     = "appdb"
+db_username = "appuser"
+db_password = "change-me-123"
+db_tier     = "db-custom-1-3840"
+
+# Optionally use a domain to enable HTTPS with managed certs
+# domain_name = "app.example.com"

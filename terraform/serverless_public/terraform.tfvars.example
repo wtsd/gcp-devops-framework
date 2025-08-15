@@ -1,0 +1,12 @@
+project_id   = "your-gcp-project-id"
+region       = "us-east1"
+project_name = "serverless-web"
+serverless_subnet_cidr = "10.90.0.0/28"
+
+container_image = "us-docker.pkg.dev/cloudrun/container/hello"
+container_port  = 8080
+
+db_name     = "appdb"
+db_username = "appuser"
+db_password = "change-me-123"
+db_tier     = "db-custom-1-3840"
